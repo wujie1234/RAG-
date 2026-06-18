@@ -1,0 +1,84 @@
+# ============ Python ============
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+.venv/
+venv/
+env/
+
+# ============ Node.js ============
+node_modules/
+frontend/node_modules/
+*.log
+npm-debug.log*
+
+# ============ IDE ============
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ============ Environment ============
+.env
+.env.local
+.env.*.local
+
+# ============ Logs ============
+backend/logs/
+backend/*.log
+backend/chat/chat_api.log
+
+# ============ PID files ============
+backend/pids/
+
+# ============ Output / Temp ============
+backend/output/
+backend/Text_segmentation/output/
+*.tmp
+
+# ============ Milvus data (too large for GitHub) ============
+backend/Database/milvus_server/data/
+backend/Database/milvus_server/volumes/
+
+# ============ MySQL data ============
+backend/knowledge-management/mysql/data/
+backend/knowledge-management/mysql/logs/
+
+# ============ MinerU Docker data ============
+minerU/MinerU_2_5_4/docker/vllm_cache/
+minerU/MinerU_2_5_4/docker/models/
+minerU/MinerU_2_5_4/docker/torchinductor/
+minerU/MinerU_2_5_4/docker/torchindutor/
+minerU/MinerU_2_5_4/demo/output/
+
+# ============ Visualization outputs (too large) ============
+backend/mineru_visualizations/
+
+# ============ Large PDF files ============
+backend/data/*.pdf
+
+# ============ Large binary files ============
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.onnx
+*.wal
+*.sst
+
+# ============ Test outputs (not needed in repo) ============
+backend/Information-Extraction/01_rule_based/*/output/
+backend/Information-Extraction/02_vlm_based/*/output*/
+backend/Information-Extraction/02_vlm_based/gptpdf/output_bak/
+backend/Information-Extraction/02_vlm_based/output_*/
+
+# ============ OS ============
+.DS_Store
+Thumbs.db
+desktop.ini
